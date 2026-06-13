@@ -1,0 +1,201 @@
+    1  df
+    2  df -h
+    3  df -H
+    4  df -h
+    5  clear
+    6  history 
+    7  cat /etc/passwd
+    8  cat /etc/group
+    9  clear
+   10  mkdir dir-370758
+   11  useradd -u 5501 user1
+   12  sudo useradd -u 5501 user1
+   13  useradd -u 5502 user2
+   14  sudo useradd -u 5502 user2
+   15  sudo useradd -u 5503 user3
+   16  groupadd -g 4444 curators
+   17  sudo groupadd -g 4444 curators
+   18  sudo useradd -G curators curator1
+   19  sudo useradd -G curators curator2
+   20  sudo chmod 700 dir-370758
+   21  sudo setfacl -m u:user1:rwx,u:user2:rwx,u:user3:rwx,g:curators:rx,o::--- dir-370758
+   22  sudo setfacl -d -m u:user1:rwx,u:user2:rwx,u:user3:rwx,g:curators:rx,o::--- dir-370758
+   23  history 
+   24  cat /etc/passwd
+   25  cat /etc/group
+   26  passwd user1
+   27  sudo passwd user1
+   28  sudo passwd -S user1
+   29  sudo passwd -u user1
+   30  sudo passwd user1
+   31  sudo passwd -S user1
+   32  sudo passwd -u user1
+   33  xinput list
+   34  xinput set-prop 2 "libinput Scrolling Pixel Distance" 50
+   35  xinput set-prop 2 "libinput Scrolling Pixel Distance" 80
+   36  nmcil help
+   37  nmcli help
+   38  nmcli device status 
+   39  nmcli con show
+   40  nmcli con mod wlp1s0 ipv4.method manual ipv4.addresses 192.168.1.100/24 ipv4.gateway 192.168.1.1 ipv4.dns "8.8.8.8"
+   41  nmcli con mod  ipv4.method manual ipv4.addresses 192.168.1.100/24 ipv4.gateway 192.168.1.1 ipv4.dns "8.8.8.8"
+   42  ip link show
+   43  ip addr show wlp1s0
+   44  nmcli device status 
+   45  nmcli con mod MGTS_GPON_0211 ipv4.method manual ipv4.addresses 192.168.1.100/24 ipv4.gateway 192.168.1.1 ipv4.dns "8.8.8.8"
+   46  nmcli connection down MGTS_GPON_0211
+   47  nmcli connection up MGTS_GPON_0211
+   48  ip addr show MGTS_GPON_0211
+   49  ip addr show
+   50  ip route show default
+   51  hostnamectl set-hostname mephi-2026.domain.local
+   52  hostname
+   53  ping -c 4 8.8.8.8
+   54  nmcli con mod MGTS_GPON_0211 ipv4.method auto
+   55  nmcli connection up MGTS_GPON_0211
+   56  ping -c 4 8.8.8.8
+   57  nmcli con mod MGTS_GPON_0211 ipv4.method manual ipv4.addresses 192.168.1.100/24 ipv4.gateway 192.168.1.1 ipv4.dns "8.8.8.8"
+   58  nmcli connection up MGTS_GPON_0211
+   59  cat /etc/resolv.cpnf
+   60  cat /etc/resolv.con
+   61  nmcli con mod MGTS_GPON_0211 ipv4.method manual ipv4.addresses 192.168.1.100/24 ipv4.gateway 192.168.1.1 ipv4.dns 8.8.8.8
+   62  nmcli connection up MGTS_GPON_0211
+   63  cat /etc/resolv.conf
+   64  ping 192.168.1.1
+   65  nmcli con mod MGTS_GPON_0211 ipv4.method auto
+   66  nmcli connection up MGTS_GPON_0211
+   67  ping 192.168.1.1
+   68  ping 8.8.8.8
+   69  hostname
+   70  ip a
+   71  nmcli con show
+   72  nmcli con mod MGTS_GPON_0211 ipv4.method manual ipv4.addresses 192.168.1.100/24 ipv4.gateway 192.168.1.1 ipv4.dns "8.8.8.8"
+   73  ip route show default >> /tmp/network_check.txt
+   74  echo ""  >> /tmp/network_check.txt
+   75  ping -c 4 8.8.8.8  >> /tmp/network_check.txt
+   76  echo ""  >> /tmp/network_check.txt
+   77  ping -c 4 192.168.1.1  >> /tmp/network_check.txt
+   78  cat /tmp/network_check.txt
+   79  ping -c 4 192.168.1.1  >> /tmp/network_check.txt
+   80  less /tmp/network_check.txt
+   81  ip route show default
+   82  cat /tmp/network_check.txt
+   83  ping -c 4 8.8.8.8  >> /tmp/network_check.txt
+   84  cat /tmp/network_check.txt
+   85  ip link show
+   86  ip addr show wlp1s0
+   87  systemctl stop firewalld
+   88  ping -c 4 8.8.8.8
+   89  ping -c 4 192.168.1.1
+   90  nmcli con mod MGTS_GPON_0211 ipv4.method auto
+   91  nmcli connection up MGTS_GPON_0211
+   92  nmcli con mod MGTS_GPON_0211 ipv4.method manual ipv4.addresses 192.168.1.100/24 ipv4.gateway 192.168.1.1 ipv4.dns "8.8.8.8"
+   93  nmcli connection up MGTS_GPON_0211
+   94  dnf install -y nginx tcpdump libcap-ng-utils
+   95  sudo dnf install -y nginx tcpdump libcap-ng-utils
+   96  dnf install -y dnf-plugin-download
+   97  sudo dnf install -y dnf-plugin-download
+   98  sudo dnf download tcpdump --downloaddir=/tmp
+   99  sudo dnf download tcpdump
+  100  sudo rm tcpdump-*.rmp
+  101  cd /tmp
+  102  sudo dnf download tcpdump
+  103  ls -l /tmp/tcpdump*.rmp
+  104  ls -l /tmp
+  105  sudo rmp -ivh /tmp/tcpdump-4.99.6-2.fc43.x86_64.rpm
+  106  sudo rpm -ivh /tmp/tcpdump-4.99.6-2.fc43.x86_64.rpm
+  107  cd ..
+  108  ls -l 
+  109  sudo rm tcpdump-4.99.6-2.fc43.x86_64.rpm
+  110  sudo rm tcpdump.8.gz
+  111  cd /usr/share/man/man8
+  112  sudo rm tcpdump.8.gz
+  113  cd ..
+  114  cd
+  115  cd /tmp
+  116  sudo rpm -ivh /tmp/tcpdump-4.99.6-2.fc43.x86_64.rpm
+  117  cd ..
+  118  sudo dnf remove -y tcpdump
+  119  cd /tmp
+  120  sudo dnf remove -y tcpdump
+  121  cd ..
+  122  cd /tmp
+  123  sudo dnf download tcpdump
+  124  ls -l /tmp/tcpdump-14*
+  125  ls -l /tmp
+  126  sudo rmp -ivh /tmp/tcpdump-4.99.6-2.fc43.x86_64.rpm
+  127  sudo rpm -ivh /tmp/tcpdump-4.99.6-2.fc43.x86_64.rpm
+  128  rpm -q tcpdump
+  129  cd ..
+  130  cat /proc/devices
+  131  lsblk /dev/sdb
+  132  sudo dd if=/dev/zero of=/tmp/second_disk.img bs=1M count=1024
+  133  sudo losetup /dev/sdb /temp/second_dick.img
+  134  sudo losetup /dev/loop0 /temp/second_dick.img
+  135  ls -l /tmp
+  136  ls -l /dev
+  137  sudo modprobe loop
+  138  lsblk /dev/sdb
+  139  lsblk /dev/sd*
+  140  sudo losetup /dev/loop0 /temp/second_dick.img
+  141  sudo mknod -m 660 /dev/loop0 b 7 0
+  142  sudo losetup /dev/loop0 /temp/second_dick.img
+  143  sudo losetup -fP /tmp/second_disk.img 
+  144  losetup -l
+  145  sudo fdisk /dev/loop0
+  146  lsblk /dev/loop0
+  147  sudo mkfs.ext4 -L MEPHI_DATA /dev/loop0p1
+  148  sudo mkdir -p /data/mephi-web
+  149  echo "LABEL=MEPHI_DATA /data/mephi-web ext4 defaults 0 2" | sudo tee -a /etc/fstab
+  150  sudo mount /data/mephi-web
+  151  systemctl daemon-reload
+  152  df -h /data/mephi-web
+  153  mount | grep mephi-web
+  154  sudo systemctl start nginx
+  155  sudo systemctl enable nginx
+  156  sudo systemctl status nginx
+  157  sudo journalctl -u nginx --since "5 min ago" > /tmp/nginx_recent_logs.txt
+  158  cat /tmp/nginx_recent_logs.txt
+  159  sudo useradd mephi-admin
+  160  echo "mephi-admin:P@ssw0rd2026" | sudo chpasswd
+  161  sudo groupadd mephi-devs
+  162  sudo usermod -aG mephi-devs mephi-admin
+  163  sudo chown mephi-admin:mephi-devs /data/mephi-web
+  164  sudo chown 2775 /data/mephi-web
+  165  ls -ld /data/mephi-web
+  166  id mephi-admin
+  167  getent group mephi-devs
+  168  sudo chown mephi-admin:mephi-devs /data/mephi-web
+  169  sudo chown 2775 /data/mephi-web
+  170  ls -ld /data/mephi-web
+  171  stat /data/mephi-web
+  172  sudo chown mephi-admin /data/mephi-web
+  173  sudo chown 2775 /data/mephi-web
+  174  ls -ld /data/mephi-web
+  175  sudo chown mephi-admin /data/mephi-web
+  176  ls -ld /data/mephi-web
+  177  sudo chmod 2775 /data/mephi-web
+  178  ls -ld /data/mephi-web
+  179  getenforce
+  180  sudo semanage fcontext -a -t httpd_sys_content_t "/data/mephi-web(/.*)?"
+  181  sudo restorecon -Rv /data/mephi-web
+  182  ls -lZ /data/mephi-web
+  183  ls -ldZ /data/mephi-web
+  184  ls -lZ /data/mephi-web
+  185  sudo chmod u-s /usr/sbin/tcpdump
+  186  sudo setcap cap_net_raw,cap_net_admin+ep /usr/sbin/tcpdump
+  187  getcap /usr/sbin/tcpdump
+  188  sudo -u mephi-admin tcpdump --help
+  189  sudo sh -c 'echo "root" > /etc/denied_users'
+  190  sudo nano /etc/pam.d/login
+  191  sudo nano /etc/pam.d/sshd
+  192  sudo systemctl restart sshd
+  193  ssh root@localhost
+  194  sudo -u mephi-admin bash
+  195  sudo nano /etc/nginx/nginx.conf
+  196  sudo nginx -t
+  197  sudo systemctl restart nginx
+  198  ls -lZ /data/mephi-web
+  199  curl http://localhost
+  200  curl http://192.168.1.70
+  201  history > ~/project_history.txt
